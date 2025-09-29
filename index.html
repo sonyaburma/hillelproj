@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <title>MySite</title>
+</head> 
+<body>
+    <header class="container header">
+       <div class="header__box">
+        <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="logo of the firm">
+        UpDate
+       </a> 
+       <nav class="nav" role="navigation">
+            <ul class="nav__list">
+                <li>
+                    <a class="link" href="#">Courses</a>
+                </li>
+                <li>
+                    <a class="link" href="#">Teachers</a>
+                </li>
+                <li>
+                    <a class="link" href="#">Blog</a>
+                </li>
+            </ul>
+        </nav>
+       </div>
+
+        <div class="button-box">
+            <a class="header__link" href="#" aria-label="Change language">
+                En
+            </a>
+            <a class="header__link" href="#">
+                Sing in
+            </a>
+            <a class="header__btn" href="#">
+                Trial free
+            </a>
+        </div>
+    </header>    
+
+    <main role="main">
+        <section class="offer container">
+            <div class="offer__holder">
+                <h1 class="offer__title">
+                    Explore tousands of hands-on creative classes.
+                </h1>
+                <p class="offer__description">
+                    Start learning 
+                    <span class="offer__span">
+                        free
+                    </span>
+                </p>
+                <button class="button">
+                    Choose a course
+                </button>
+
+                <p class="offer__sale">
+                    50%
+                </p>
+                <p class="offer__time">
+                    <time> 24 Days </time>
+                    <time> 17:44:16 </time>
+                </p>
+            </div>
+
+            <ul class="offer_list">
+                <li class="offer__marketer offer__item">
+                    Marketer
+                </li>
+                <li class="offer__illustrator offer__item">
+                    Illustrator
+                </li>
+                <li class="offer__animator offer__item">
+                    Animator
+                </li>
+                <li class="offer__programmer offer__item">
+                    Programmer
+                </li>
+                <li class="offer__designer offer__item">
+                    Designer
+                </li>
+                <li class="offer__photographer offer__item">
+                    Photographer
+                </li>
+            </ul>
+        </section>
+        
+        <section class="learn">
+            <div class="learn-container container">
+                <div class="learn__text"> 
+                    <h2 class="learn__title">
+                        What you will learn
+                    </h2>
+                    <p class="learn__description p1">
+                        Up-to-date knowledge from recognized market experts for beginners and practitioners                    
+                    </p>
+                    <p class="learn__description p2">
+                        On the platform, you can gain knowledge on current topics and
+                        in-demand skills. All courses are aimed at practice: we monitor the relevance of the material and help with employment and internship                    </p>
+                </div>
+
+                <div class="learn__couters">
+                    <div class="learn__couters__item r1">
+                        <p class="learn__couters__number">
+                            56
+                        </p>
+                        <p class="learn__couters__description">
+                            Courses
+                        </p>
+                        <img class="learn_img" src="img/Line 1.svg" alt="line1">
+                    </div>
+
+                    <div class="learn__couters__item r2">
+                        <p class="learn__couters__number">
+                            108
+                        </p>
+                        <p class="learn__couters__description">
+                            Curators
+                        </p>
+                        <img class="learn_img" src="img/Line 2.svg" alt="line2">
+                    </div>
+
+                    <div class="learn__couters__item r3">
+                        <p class="learn__couters__number">
+                            3723
+                        </p>
+                        <p class="learn__couters__description">
+                            Graduates
+                        </p>
+                        <img class="learn_img" src="img/Line 3.svg" alt="line3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="discover-container container">
+            <h2 class="discover__title">
+                Discover Lifelong <br> Learning
+            </h2>
+
+            <div class="discover_nav">
+                <div class="discover_nav_block">
+                    <ul class="discover__list">
+                        <li>
+                            <button class="discover__button popular active" data-for="popular">
+                                Popular
+                            </button><br>
+                        </li>
+                        
+                        <li>
+                            <button class="discover__button" data-for="animation">
+                                Animation
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="discover__button" data-for="design">
+                                Design
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="discover__button" data-for="illustration">
+                                Illustration
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="discover__button" data-for="programming">
+                                Programming
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="discover__button" data-for="photo_film">
+                                Photo & Film
+                            </button>
+                        </li>
+
+                        <li>
+                            <button class="discover__button" data-for="marketing">
+                                Marketing
+                            </button>
+                        </li>
+                    </ul>
+
+                    <a class="discover__more" href="#">
+                        See more
+                        <img class="arrow" src="img/see_more_arrow.svg" alt="see more">
+                    </a>
+                </div>
+            </div>
+            
+            <div class="discover__cards active" data-tab="popular">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-1.jpg" alt="Sales Marketing">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Sales Marketing 
+                    </h3>
+                    <p class="discover__cards__length">
+                        6 months
+                    </p>
+                </article>
+
+                <article class="discover__cards__item">
+                    <img src="img/card-img-2.jpg" alt="Data analytics">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Data analytics 
+                    </h3>
+                    <p class="discover__cards__length">
+                        9 months
+                    </p>
+                </article>
+
+                <article class="discover__cards__item">
+                    <img src="img/card-img-3.jpg" alt="Design art" >
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Design art 
+                    </h3>
+                    <p class="discover__cards__length">
+                        4 months
+                    </p>
+                </article>
+
+                <article class="discover__cards__item">
+                    <img src="img/card-img-4.jpg" alt="Animation">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Animation 
+                    </h3>
+                    <p class="discover__cards__length">
+                        8 months
+                    </p>
+                </article> 
+            </div>
+
+            <div class="discover__cards" data-tab="animation">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-4.jpg" alt="Animation">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Animation 
+                    </h3>
+                    <p class="discover__cards__length">
+                        8 months
+                    </p>
+                </article> 
+            </div>
+
+             <div class="discover__cards active" data-tab="design">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-3.jpg" alt="Design art">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Design art 
+                    </h3>
+                    <p class="discover__cards__length">
+                        4 months
+                    </p>
+                </article>
+            </div>
+
+            <div class="discover__cards active" data-tab="illustration">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-3.jpg" alt="Design art">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Design art 
+                    </h3>
+                    <p class="discover__cards__length">
+                        4 months
+                    </p>
+                </article>
+
+                <article class="discover__cards__item">
+                    <img src="img/card-img-4.jpg" alt="Animation">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Animation 
+                    </h3>
+                    <p class="discover__cards__length">
+                        8 months
+                    </p>
+                </article> 
+            </div>
+            
+            <div class="discover__cards active" data-tab="programming">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-2.jpg" alt="Data analytics">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Data analytics 
+                    </h3>
+                    <p class="discover__cards__length">
+                        9 months
+                    </p>
+                </article>
+            </div>
+
+            <div class="discover__cards active" data-tab="photo_film">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-4.jpg" alt="Animation">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Animation 
+                    </h3>
+                    <p class="discover__cards__length" tabindex="0">
+                        8 months
+                    </p>
+                </article> 
+            </div>
+
+             <div class="discover__cards active" data-tab="marketing">
+                <article class="discover__cards__item">
+                    <img src="img/card-img-1.jpg" alt="Sales Marketing">
+                    <h3 class="discover__cards__tittle" tabindex="0">
+                        Sales Marketing 
+                    </h3>
+                    <p class="discover__cards__length">
+                        6 months
+                    </p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="find__programm">
+          <div class="find-container container">
+            <div class="find__programm__text">
+                    <h2 class="find__programm__title">
+                        Can't find a suitable <br> program?
+                    </h2>
+                <p class="find__programm__description">
+                    We will help you with the choice!
+                </p>
+            </div>
+
+            <form form action="https://fom.in.ua/echo" class="find__programm__form" aria-label="Write here your cotacts and we will text you.">
+                <input type="text" name="name" placeholder="Name">
+                <input type="email" name="email" placeholder="Email">
+                <div role="button" aria-pressed="false" class="find__programm__button">
+                    Help me
+                </div>
+            </form>
+          </div>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__columns">
+            <div class="footer__box">
+                <a class="footer__logo" href="index.html">
+                <img src="img/footer-logo.svg" alt="logo of the firm" aria-label="If you click you will go to the start page">
+                UpDate
+                </a>
+                <a class="mail_link" href="mailto:burmasofiia26@gmail.com">burmasofiia26@gmail.com</a>
+                <a class="tel_link" href="tel:380959595959">+380 9595 95959</a>
+            </div>
+
+            <div class="sitemap">
+                <h6 class="sitemap__title">Courses</h6>
+
+                <ul class="sitemap__list">
+                    <li>
+                        <a class="sitemap__list_items" href="#">Animation</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Design</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Illustration</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Programming</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Photo & Film</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Marketing</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sitemap">
+                <h6 class="sitemap__title">Teachers</h6>
+
+                <ul class="sitemap__list">
+                    <li>
+                        <a class="sitemap__list_items" href="#">All teachers</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Becoma a teacher</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sitemap">
+                <h6 class="sitemap__title">Information</h6>
+
+                <ul class="sitemap__list">
+                    <li>
+                        <a class="sitemap__list_items" href="#">Blog</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">About us</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sitemap">
+                <h6 class="sitemap__title">En</h6>
+
+                <ul class="sitemap__list">
+                    <li>
+                        <a class="sitemap__list_items" href="#">English</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">French</a>
+                    </li>
+
+                    <li>
+                        <a class="sitemap__list_items" href="#">Ukrainian</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <a class="copyright_link" href="#">Policy privacy</a>
+            <p class="copyright_item"> Copyright 2022. All rights reserved</p>
+        </div>
+        </div>
+    </footer>
+
+    <script src="./scr/script.js"></script>
+
+</body>
+</html>
